@@ -4,5 +4,5 @@
 User-agent: *
 Allow: /
 
-# رابط خريطة الموقع (استبدل YOUR-USERNAME باسم حسابك في GitHub)
-Sitemap: https://YOUR-USERNAME.github.io/abu-ayoub-dental/sitemap.xml
+# رابط خريطة الموقع (استبدل Mohameddjalti باسم حسابك في GitHub)
+Sitemap: https://Mohameddjalti.github.io/abu-ayoub-dental/sitemap.xml
