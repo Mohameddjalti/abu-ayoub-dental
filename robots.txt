@@ -1,0 +1,8 @@
+# ملف robots.txt لموقع عيادة أبو أيوب لطب الأسنان
+# يسمح لجميع محركات البحث بالزحف إلى الموقع
+
+User-agent: *
+Allow: /
+
+# رابط خريطة الموقع (استبدل YOUR-USERNAME باسم حسابك في GitHub)
+Sitemap: https://YOUR-USERNAME.github.io/abu-ayoub-dental/sitemap.xml
