@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abu Ayoub Dental Clinic | عيادة أبو أيوب لطب الأسنان</title>
+  <meta name="description" content="عيادة أبو أيوب لطب الأسنان: علاج التسوس وتنظيف الأسنان والتبييض والتقويم والزراعة وطب أسنان الأطفال. احجز موعدك الآن.">
+  <meta name="keywords" content="طبيب أسنان, عيادة أسنان, dentist, clinique dentaire, Abu Ayoub">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://YOUR-USERNAME.github.io/abu-ayoub-dental/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Abu Ayoub Dental Clinic | عيادة أبو أيوب لطب الأسنان">
+  <meta property="og:description" content="عيادة أسنان حديثة بخدمات متكاملة. احجز موعدك بسهولة.">
+  <meta property="og:url" content="https://YOUR-USERNAME.github.io/abu-ayoub-dental/">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ===== الهيدر والقائمة ===== -->
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a href="#top" class="logo">
+        <i class="fa-solid fa-tooth"></i>
+        <span data-ar="عيادة أبو أيوب" data-fr="Clinique Abu Ayoub">عيادة أبو أيوب</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="#services" data-ar="الخدمات" data-fr="Services">الخدمات</a>
+        <a href="#about" data-ar="الطبيب" data-fr="Le docteur">الطبيب</a>
+        <a href="#gallery" data-ar="المعرض" data-fr="Galerie">المعرض</a>
+        <a href="#faq" data-ar="الأسئلة الشائعة" data-fr="FAQ">الأسئلة الشائعة</a>
+        <a href="#booking" data-ar="احجز موعداً" data-fr="Réserver">احجز موعداً</a>
+        <a href="#contact" data-ar="اتصل بنا" data-fr="Contact">اتصل بنا</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="lang-btn" id="langToggle" aria-label="Change language">FR</button>
+        <button class="menu-btn" id="menuBtn" aria-label="القائمة" aria-expanded="false">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== الصفحة الرئيسية (Hero) ===== -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-text reveal">
+          <span class="badge" data-ar="عيادة أسنان حديثة" data-fr="Clinique dentaire moderne">عيادة أسنان حديثة</span>
+          <h1 data-ar="ابتسامتك تستحق العناية الأفضل" data-fr="Votre sourire mérite le meilleur soin">ابتسامتك تستحق العناية الأفضل</h1>
+          <p class="hero-desc" data-ar="نقدم علاج الأسنان والتجميل وزراعة الأسنان وطب أسنان الأطفال، بأحدث الأجهزة وأسلوب مريح يراعي راحتك في كل زيارة."
+             data-fr="Soins dentaires, esthétique, implants et dentisterie pédiatrique, avec des équipements modernes et un confort pensé pour vous.">
+            نقدم علاج الأسنان والتجميل وزراعة الأسنان وطب أسنان الأطفال، بأحدث الأجهزة وأسلوب مريح يراعي راحتك في كل زيارة.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#booking" class="btn btn-primary">
+              <i class="fa-regular fa-calendar-check"></i>
+              <span data-ar="احجز موعداً" data-fr="Prendre rendez-vous">احجز موعداً</span>
+            </a>
+            <a href="#" class="btn btn-whatsapp" id="heroWhatsapp" target="_blank" rel="noopener">
+              <i class="fa-brands fa-whatsapp"></i>
+              <span data-ar="تواصل عبر WhatsApp" data-fr="Écrire sur WhatsApp">تواصل عبر WhatsApp</span>
+            </a>
+          </div>
+
+          <ul class="trust-points">
+            <li><strong>+10</strong> <span data-ar="سنوات خبرة" data-fr="ans d'expérience">سنوات خبرة</span></li>
+            <li><strong>+5000</strong> <span data-ar="مريض راضٍ" data-fr="patients satisfaits">مريض راضٍ</span></li>
+            <li><strong>24/7</strong> <span data-ar="استقبال الطلبات" data-fr="demandes acceptées">استقبال الطلبات</span></li>
+          </ul>
+          <p class="sample-note" data-ar="* الأرقام تجريبية، عدّلها حسب عيادتك." data-fr="* Chiffres indicatifs, à modifier.">* الأرقام تجريبية، عدّلها حسب عيادتك.</p>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-card">
+            <i class="fa-solid fa-tooth"></i>
+            <h3 data-ar="رعاية كاملة لأسنانك" data-fr="Soins complets">رعاية كاملة لأسنانك</h3>
+            <p data-ar="فريق متخصص وأجهزة حديثة" data-fr="Équipe spécialisée et équipements modernes">فريق متخصص وأجهزة حديثة</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== الخدمات ===== -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-ar="خدماتنا" data-fr="Nos services">خدماتنا</span>
+          <h2 data-ar="خدمات طبية متكاملة لكل أفراد العائلة" data-fr="Des soins complets pour toute la famille">خدمات طبية متكاملة لكل أفراد العائلة</h2>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-icon"><i class="fa-solid fa-tooth"></i></div>
+            <h3 data-ar="علاج تسوس الأسنان" data-fr="Traitement des caries">علاج تسوس الأسنان</h3>
+            <p data-ar="تشخيص دقيق وعلاج مريح للتسوس بأحدث الطرق للحفاظ على سنك الطبيعي." data-fr="Diagnostic précis et traitement confortable pour préserver votre dent naturelle.">تشخيص دقيق وعلاج مريح للتسوس بأحدث الطرق للحفاظ على سنك الطبيعي.</p>
+            <button class="btn-link" data-service="caries"><span data-ar="اعرف المزيد" data-fr="En savoir plus">اعرف المزيد</span> <i class="fa-solid fa-arrow-left"></i></button>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon"><i class="fa-solid fa-hand-sparkles"></i></div>
+            <h3 data-ar="تنظيف الأسنان" data-fr="Détartrage">تنظيف الأسنان</h3>
+            <p data-ar="إزالة الجير والبلاك بشكل احترافي للحصول على أسنان نظيفة ولثة صحية." data-fr="Élimination du tartre et de la plaque pour des dents propres et des gencives saines.">إزالة الجير والبلاك بشكل احترافي للحصول على أسنان نظيفة ولثة صحية.</p>
+            <button class="btn-link" data-service="cleaning"><span data-ar="اعرف المزيد" data-fr="En savoir plus">اعرف المزيد</span> <i class="fa-solid fa-arrow-left"></i></button>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon"><i class="fa-solid fa-sun"></i></div>
+            <h3 data-ar="تبييض الأسنان" data-fr="Blanchiment">تبييض الأسنان</h3>
+            <p data-ar="ابتسامة أكثر إشراقاً بجلسات تبييض آمنة تناسب حساسية أسنانك." data-fr="Un sourire plus éclatant avec des séances de blanchiment sûres et adaptées.">ابتسامة أكثر إشراقاً بجلسات تبييض آمنة تناسب حساسية أسنانك.</p>
+            <button class="btn-link" data-service="whitening"><span data-ar="اعرف المزيد" data-fr="En savoir plus">اعرف المزيد</span> <i class="fa-solid fa-arrow-left"></i></button>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon"><i class="fa-solid fa-grip-lines"></i></div>
+            <h3 data-ar="تقويم الأسنان" data-fr="Orthodontie">تقويم الأسنان</h3>
+            <p data-ar="حلول تقويم للأطفال والكبار لتحسين الإطباق ومظهر الابتسامة." data-fr="Solutions d'orthodontie pour enfants et adultes afin d'améliorer l'occlusion.">حلول تقويم للأطفال والكبار لتحسين الإطباق ومظهر الابتسامة.</p>
+            <button class="btn-link" data-service="orthodontics"><span data-ar="اعرف المزيد" data-fr="En savoir plus">اعرف المزيد</span> <i class="fa-solid fa-arrow-left"></i></button>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+            <h3 data-ar="زراعة الأسنان" data-fr="Implants dentaires">زراعة الأسنان</h3>
+            <p data-ar="تعويض الأسنان المفقودة بزراعات تبدو وتعمل كالأسنان الطبيعية." data-fr="Remplacement des dents manquantes par des implants naturels et durables.">تعويض الأسنان المفقودة بزراعات تبدو وتعمل كالأسنان الطبيعية.</p>
+            <button class="btn-link" data-service="implants"><span data-ar="اعرف المزيد" data-fr="En savoir plus">اعرف المزيد</span> <i class="fa-solid fa-arrow-left"></i></button>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon"><i class="fa-solid fa-droplet"></i></div>
+            <h3 data-ar="علاج اللثة" data-fr="Soins des gencives">علاج اللثة</h3>
+            <p data-ar="علاج التهابات اللثة ومشاكل النزيف للحفاظ على الأسنان والأنسجة المحيطة بها." data-fr="Traitement des gingivites et saignements pour protéger vos dents et vos gencives.">علاج التهابات اللثة ومشاكل النزيف للحفاظ على الأسنان والأنسجة المحيطة بها.</p>
+            <button class="btn-link" data-service="gums"><span data-ar="اعرف المزيد" data-fr="En savoir plus">اعرف المزيد</span> <i class="fa-solid fa-arrow-left"></i></button>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon"><i class="fa-solid fa-teeth"></i></div>
+            <h3 data-ar="التركيبات السنية" data-fr="Prothèses dentaires">التركيبات السنية</h3>
+            <p data-ar="تركيبات متحركة وثابتة بمواد عالية الجودة تحقق وظيفة ومظهراً مثالياً." data-fr="Prothèses fixes et amovibles en matériaux de haute qualité.">تركيبات متحركة وثابتة بمواد عالية الجودة تحقق وظيفة ومظهراً مثالياً.</p>
+            <button class="btn-link" data-service="prosthetics"><span data-ar="اعرف المزيد" data-fr="En savoir plus">اعرف المزيد</span> <i class="fa-solid fa-arrow-left"></i></button>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon"><i class="fa-solid fa-syringe"></i></div>
+            <h3 data-ar="علاج عصب الأسنان" data-fr="Traitement de canal">علاج عصب الأسنان</h3>
+            <p data-ar="إنقاذ السن المصاب بعلاج العصب بطريقة دقيقة وهادئة وبأقل إزعاج ممكن." data-fr="Sauvegarde de la dent touchée par un traitement de canal précis et confortable.">إنقاذ السن المصاب بعلاج العصب بطريقة دقيقة وهادئة وبأقل إزعاج ممكن.</p>
+            <button class="btn-link" data-service="rootcanal"><span data-ar="اعرف المزيد" data-fr="En savoir plus">اعرف المزيد</span> <i class="fa-solid fa-arrow-left"></i></button>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon"><i class="fa-solid fa-child"></i></div>
+            <h3 data-ar="طب أسنان الأطفال" data-fr="Dentisterie pédiatrique">طب أسنان الأطفال</h3>
+            <p data-ar="بيئة مرحة وآمنة لعلاج أسنان الأطفال وتعويدهم على زيارة الطبيب." data-fr="Un environnement ludique et sûr pour les soins des enfants.">بيئة مرحة وآمنة لعلاج أسنان الأطفال وتعويدهم على زيارة الطبيب.</p>
+            <button class="btn-link" data-service="kids"><span data-ar="اعرف المزيد" data-fr="En savoir plus">اعرف المزيد</span> <i class="fa-solid fa-arrow-left"></i></button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== الطبيب والعيادة ===== -->
+    <section class="section section-alt" id="about">
+      <div class="container about-grid">
+        <div class="doctor-card reveal">
+          <div class="doctor-photo">
+            <!-- ضع صورة الطبيب هنا لاحقاً: assets/images/doctor.jpg -->
+            <span class="doctor-initials">د.</span>
+          </div>
+          <h3 data-ar="د. اسم الطبيب" data-fr="Dr. Nom du praticien">د. اسم الطبيب</h3>
+          <p class="specialty" data-ar="أخصائي جراحة وزراعة الأسنان" data-fr="Chirurgien-dentiste spécialiste">أخصائي جراحة وزراعة الأسنان</p>
+        </div>
+
+        <div class="doctor-info reveal">
+          <span class="eyebrow" data-ar="عن الطبيب" data-fr="À propos du docteur">عن الطبيب</span>
+          <h2 data-ar="نؤمن أن الثقة تبدأ بالاستماع" data-fr="La confiance commence par l'écoute">نؤمن أن الثقة تبدأ بالاستماع</h2>
+          <p data-ar="هذا النص تجريبي. اكتب هنا نبذة عن الطبيب ومسيرته المهنية وفلسفته في العلاج." data-fr="Texte indicatif. Présentez ici le praticien, son parcours et sa philosophie de soin.">هذا النص تجريبي. اكتب هنا نبذة عن الطبيب ومسيرته المهنية وفلسفته في العلاج.</p>
+
+          <h4 data-ar="المؤهلات والخبرات" data-fr="Diplômes et expérience">المؤهلات والخبرات</h4>
+          <ul class="check-list">
+            <li data-ar="دكتوراه في طب الأسنان (مثال)" data-fr="Doctorat en chirurgie dentaire (exemple)">دكتوراه في طب الأسنان (مثال)</li>
+            <li data-ar="تخصص في زراعة الأسنان (مثال)" data-fr="Spécialisation en implantologie (exemple)">تخصص في زراعة الأسنان (مثال)</li>
+            <li data-ar="عضو في الجمعية المهنية (مثال)" data-fr="Membre d'une société professionnelle (exemple)">عضو في الجمعية المهنية (مثال)</li>
+          </ul>
+          <p class="sample-note" data-ar="* المؤهلات أمثلة توضيحية، استبدلها بمؤهلات الطبيب الحقيقية فقط." data-fr="* Exemples, à remplacer par les diplômes réels.">* المؤهلات أمثلة توضيحية، استبدلها بمؤهلات الطبيب الحقيقية فقط.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== معرض الصور ===== -->
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-ar="معرض العيادة" data-fr="Galerie">معرض العيادة</span>
+          <h2 data-ar="تعرّف على مكان علاجك" data-fr="Découvrez notre clinique">تعرّف على مكان علاجك</h2>
+        </div>
+        <div class="gallery-grid">
+          <figure class="gallery-item reveal">
+            <div class="gallery-placeholder"><i class="fa-regular fa-image"></i></div>
+            <figcaption data-ar="قاعة الاستقبال" data-fr="Salle d'accueil">قاعة الاستقبال</figcaption>
+          </figure>
+          <figure class="gallery-item reveal">
+            <div class="gallery-placeholder"><i class="fa-regular fa-image"></i></div>
+            <figcaption data-ar="غرفة العلاج" data-fr="Salle de soins">غرفة العلاج</figcaption>
+          </figure>
+          <figure class="gallery-item reveal">
+            <div class="gallery-placeholder"><i class="fa-regular fa-image"></i></div>
+            <figcaption data-ar="غرفة الأطفال" data-fr="Espace enfants">غرفة الأطفال</figcaption>
+          </figure>
+        </div>
+        <p class="sample-note center" data-ar="* ضع صورك الحقيقية في مجلد assets/images/ واستبدل المربعات." data-fr="* Ajoutez vos photos dans assets/images/.">* ضع صورك الحقيقية في مجلد assets/images/ واستبدل المربعات.</p>
+      </div>
+    </section>
+
+    <!-- ===== آراء العملاء (تجريبية) ===== -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-ar="آراء المرضى" data-fr="Avis patients">آراء المرضى</span>
+          <h2 data-ar="ماذا يقول مرضانا" data-fr="Ce que disent nos patients">ماذا يقول مرضانا</h2>
+        </div>
+        <div class="testimonials-grid">
+          <blockquote class="testimonial reveal">
+            <p data-ar="تجربة ممتازة ومريحة جداً، شكراً للفريق." data-fr="Une expérience excellente et très confortable.">تجربة ممتازة ومريحة جداً، شكراً للفريق.</p>
+            <footer data-ar="مريض (رأي تجريبي)" data-fr="Patient (avis fictif)">مريض (رأي تجريبي)</footer>
+          </blockquote>
+          <blockquote class="testimonial reveal">
+            <p data-ar="الطبيب شرح لي كل خطوة بوضوح، وأنصح بالتعامل معه." data-fr="Le docteur a expliqué chaque étape clairement.">الطبيب شرح لي كل خطوة بوضوح، وأنصح بالتعامل معه.</p>
+            <footer data-ar="مريضة (رأي تجريبي)" data-fr="Patiente (avis fictif)">مريضة (رأي تجريبي)</footer>
+          </blockquote>
+          <blockquote class="testimonial reveal">
+            <p data-ar="طفلي لم يخف من الزيارة أبداً، شكراً على الاهتمام." data-fr="Mon enfant n'a jamais eu peur de la visite.">طفلي لم يخف من الزيارة أبداً، شكراً على الاهتمام.</p>
+            <footer data-ar="ولي أمر (رأي تجريبي)" data-fr="Parent (avis fictif)">ولي أمر (رأي تجريبي)</footer>
+          </blockquote>
+        </div>
+        <p class="sample-note center" data-ar="* هذه آراء تجريبية موسومة للعرض فقط، ولا تمثل مرضى حقيقيين." data-fr="* Avis fictifs à titre de démonstration uniquement.">* هذه آراء تجريبية موسومة للعرض فقط، ولا تمثل مرضى حقيقيين.</p>
+      </div>
+    </section>
+
+    <!-- ===== نموذج حجز الموعد ===== -->
+    <section class="section" id="booking">
+      <div class="container booking-wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-ar="احجز موعدك" data-fr="Rendez-vous">احجز موعدك</span>
+          <h2 data-ar="أرسل طلب موعد بسهولة" data-fr="Envoyez votre demande de rendez-vous">أرسل طلب موعد بسهولة</h2>
+          <p class="booking-note" data-ar="ملاحظة: هذا طلب موعد فقط، ولن يُعتبر الموعد مؤكداً إلا بعد تأكيد العيادة لك." data-fr="Ceci est une demande de rendez-vous. Il ne sera confirmé qu'après validation par la clinique.">ملاحظة: هذا طلب موعد فقط، ولن يُعتبر الموعد مؤكداً إلا بعد تأكيد العيادة لك.</p>
+        </div>
+
+        <form class="booking-form reveal" id="bookingForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fullName" data-ar="الاسم الكامل *" data-fr="Nom complet *">الاسم الكامل *</label>
+              <input type="text" id="fullName" name="fullName" maxlength="80" autocomplete="name"
+                     data-ar-ph="مثال: أحمد بن علي" data-fr-ph="Ex : Ahmed Benali" placeholder="مثال: أحمد بن علي">
+              <small class="error-msg" data-for="fullName"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="phone" data-ar="رقم الهاتف *" data-fr="Téléphone *">رقم الهاتف *</label>
+              <input type="tel" id="phone" name="phone" maxlength="20" autocomplete="tel"
+                     data-ar-ph="مثال: 0550 00 00 00" data-fr-ph="Ex : 0550 00 00 00" placeholder="مثال: 0550 00 00 00" dir="ltr">
+              <small class="error-msg" data-for="phone"></small>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="service" data-ar="الخدمة المطلوبة *" data-fr="Service souhaité *">الخدمة المطلوبة *</label>
+              <select id="service" name="service">
+                <option value="" data-ar="اختر الخدمة" data-fr="Choisissez un service">اختر الخدمة</option>
+                <option value="caries" data-ar="علاج تسوس الأسنان" data-fr="Traitement des caries">علاج تسوس الأسنان</option>
+                <option value="cleaning" data-ar="تنظيف الأسنان" data-fr="Détartrage">تنظيف الأسنان</option>
+                <option value="whitening" data-ar="تبييض الأسنان" data-fr="Blanchiment">تبييض الأسنان</option>
+                <option value="orthodontics" data-ar="تقويم الأسنان" data-fr="Orthodontie">تقويم الأسنان</option>
+                <option value="implants" data-ar="زراعة الأسنان" data-fr="Implants dentaires">زراعة الأسنان</option>
+                <option value="gums" data-ar="علاج اللثة" data-fr="Soins des gencives">علاج اللثة</option>
+                <option value="prosthetics" data-ar="التركيبات السنية" data-fr="Prothèses dentaires">التركيبات السنية</option>
+                <option value="rootcanal" data-ar="علاج عصب الأسنان" data-fr="Traitement de canal">علاج عصب الأسنان</option>
+                <option value="kids" data-ar="طب أسنان الأطفال" data-fr="Dentisterie pédiatrique">طب أسنان الأطفال</option>
+              </select>
+              <small class="error-msg" data-for="service"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="date" data-ar="التاريخ المفضل *" data-fr="Date souhaitée *">التاريخ المفضل *</label>
+              <input type="date" id="date" name="date">
+              <small class="error-msg" data-for="date"></small>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="time" data-ar="الوقت المفضل *" data-fr="Heure souhaitée *">الوقت المفضل *</label>
+              <select id="time" name="time">
+                <option value="" data-ar="اختر الوقت" data-fr="Choisissez une heure">اختر الوقت</option>
+                <option value="09:00">09:00</option>
+                <option value="10:00">10:00</option>
+                <option value="11:00">11:00</option>
+                <option value="12:00">12:00</option>
+                <option value="14:00">14:00</option>
+                <option value="15:00">15:00</option>
+                <option value="16:00">16:00</option>
+                <option value="17:00">17:00</option>
+              </select>
+              <small class="error-msg" data-for="time"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="notes" data-ar="ملاحظات (اختياري)" data-fr="Remarques (facultatif)">ملاحظات (اختياري)</label>
+              <textarea id="notes" name="notes" rows="3" maxlength="500"
+                        data-ar-ph="اكتب أي معلومة تساعد الطبيب" data-fr-ph="Informations utiles pour le praticien" placeholder="اكتب أي معلومة تساعد الطبيب"></textarea>
+            </div>
+          </div>
+
+          <!-- حقل مخفي لمنع الروبوتات البسيط (Honeypot) -->
+          <div class="hp-field" aria-hidden="true">
+            <label for="website">Website</label>
+            <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary btn-block" id="submitBtn">
+              <i class="fa-regular fa-paper-plane"></i>
+              <span data-ar="أرسل طلب الموعد" data-fr="Envoyer la demande">أرسل طلب الموعد</span>
+            </button>
+          </div>
+
+          <div class="success-box" id="successBox" role="status" hidden>
+            <i class="fa-solid fa-circle-check"></i>
+            <div>
+              <strong data-ar="تم استلام طلبك بنجاح" data-fr="Demande bien reçue">تم استلام طلبك بنجاح</strong>
+              <p data-ar="سنتواصل معك لتأكيد الموعد. يمكنك أيضاً إرسال التفاصيل عبر WhatsApp." data-fr="Nous vous contacterons pour confirmer. Vous pouvez aussi envoyer les détails sur WhatsApp.">سنتواصل معك لتأكيد الموعد. يمكنك أيضاً إرسال التفاصيل عبر WhatsApp.</p>
+              <a href="#" class="btn btn-whatsapp btn-sm" id="sendWhatsapp" target="_blank" rel="noopener">
+                <i class="fa-brands fa-whatsapp"></i>
+                <span data-ar="أرسل التفاصيل عبر WhatsApp" data-fr="Envoyer sur WhatsApp">أرسل التفاصيل عبر WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===== ساعات العمل والتواصل ===== -->
+    <section class="section section-alt" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <span class="eyebrow" data-ar="تواصل معنا" data-fr="Contact">تواصل معنا</span>
+          <h2 data-ar="نحن في خدمتك" data-fr="Nous sommes à votre service">نحن في خدمتك</h2>
+
+          <ul class="contact-list">
+            <li>
+              <i class="fa-solid fa-location-dot"></i>
+              <div>
+                <strong data-ar="العنوان" data-fr="Adresse">العنوان</strong>
+                <span data-ar="اسم الشارع، المدينة، الولاية" data-fr="Rue, ville, wilaya">اسم الشارع، المدينة، الولاية</span>
+              </div>
+            </li>
+            <li>
+              <i class="fa-solid fa-phone"></i>
+              <div>
+                <strong data-ar="الهاتف" data-fr="Téléphone">الهاتف</strong>
+                <a href="#" id="callLink" dir="ltr">+213 XX XX XX XX</a>
+              </div>
+            </li>
+            <li>
+              <i class="fa-brands fa-whatsapp"></i>
+              <div>
+                <strong>WhatsApp</strong>
+                <a href="#" id="contactWhatsapp" target="_blank" rel="noopener" dir="ltr">+213 XX XX XX XX</a>
+              </div>
+            </li>
+          </ul>
+
+          <h4 data-ar="ساعات العمل" data-fr="Horaires">ساعات العمل</h4>
+          <ul class="hours-list" id="hoursList">
+            <!-- يتم ملؤها من script.js حسب الإعدادات -->
+          </ul>
+
+          <div class="social-links">
+            <a href="#" aria-label="Facebook" target="_blank" rel="noopener"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="TikTok" target="_blank" rel="noopener"><i class="fa-brands fa-tiktok"></i></a>
+          </div>
+        </div>
+
+        <div class="map-box reveal">
+          <iframe id="mapFrame" title="Google Maps"
+                  src="https://www.google.com/maps?q=Algiers&output=embed"
+                  loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <a href="#" id="mapLink" class="btn btn-outline btn-block" target="_blank" rel="noopener">
+            <i class="fa-solid fa-diamond-turn-right"></i>
+            <span data-ar="افتح في Google Maps" data-fr="Ouvrir dans Google Maps">افتح في Google Maps</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== الأسئلة الشائعة ===== -->
+    <section class="section" id="faq">
+      <div class="container faq-wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-ar="الأسئلة الشائعة" data-fr="FAQ">الأسئلة الشائعة</span>
+          <h2 data-ar="إجابات سريعة" data-fr="Réponses rapides">إجابات سريعة</h2>
+        </div>
+
+        <details class="faq-item reveal">
+          <summary data-ar="هل الكشف الأول مدفوع؟" data-fr="La première consultation est-elle payante ?">هل الكشف الأول مدفوع؟</summary>
+          <p data-ar="يمكن تحديد ذلك حسب سياسة العيادة. عدّل هذا النص بالمعلومة الصحيحة." data-fr="Cela dépend de la politique de la clinique. Modifiez ce texte.">يمكن تحديد ذلك حسب سياسة العيادة. عدّل هذا النص بالمعلومة الصحيحة.</p>
+        </details>
+        <details class="faq-item reveal">
+          <summary data-ar="كم تستغرق زيارة تنظيف الأسنان؟" data-fr="Combien de temps dure un détartrage ?">كم تستغرق زيارة تنظيف الأسنان؟</summary>
+          <p data-ar="عادة بين 30 و45 دقيقة حسب حالة الفم." data-fr="Généralement entre 30 et 45 minutes.">عادة بين 30 و45 دقيقة حسب حالة الفم.</p>
+        </details>
+        <details class="faq-item reveal">
+          <summary data-ar="هل يؤلم علاج العصب؟" data-fr="Le traitement de canal fait-il mal ?">هل يؤلم علاج العصب؟</summary>
+          <p data-ar="نستخدم التخدير الموضعي لضمان راحتك أثناء العلاج." data-fr="Nous utilisons une anesthésie locale pour votre confort.">نستخدم التخدير الموضعي لضمان راحتك أثناء العلاج.</p>
+        </details>
+        <details class="faq-item reveal">
+          <summary data-ar="هل يمكن للأطفال زيارة العيادة؟" data-fr="Les enfants peuvent-ils être soignés ici ?">هل يمكن للأطفال زيارة العيادة؟</summary>
+          <p data-ar="نعم، لدينا خدمات خاصة بالأطفال في بيئة مريحة." data-fr="Oui, nous disposons de soins adaptés aux enfants.">نعم، لدينا خدمات خاصة بالأطفال في بيئة مريحة.</p>
+        </details>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== الفوتر ===== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3 data-ar="عيادة أبو أيوب" data-fr="Clinique Abu Ayoub">عيادة أبو أيوب</h3>
+        <p data-ar="رعاية أسنان حديثة بمعايير عالية." data-fr="Des soins dentaires modernes et de qualité.">رعاية أسنان حديثة بمعايير عالية.</p>
+      </div>
+      <div>
+        <h4 data-ar="روابط" data-fr="Liens">روابط</h4>
+        <ul>
+          <li><a href="#services" data-ar="الخدمات" data-fr="Services">الخدمات</a></li>
+          <li><a href="#booking" data-ar="احجز موعداً" data-fr="Rendez-vous">احجز موعداً</a></li>
+          <li><a href="#contact" data-ar="اتصل بنا" data-fr="Contact">اتصل بنا</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-ar="قانوني" data-fr="Légal">قانوني</h4>
+        <ul>
+          <li><a href="pages/privacy.html" data-ar="سياسة الخصوصية" data-fr="Politique de confidentialité">سياسة الخصوصية</a></li>
+          <li><a href="pages/terms.html" data-ar="الشروط والأحكام" data-fr="Conditions d'utilisation">الشروط والأحكام</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> <span data-ar="عيادة أبو أيوب لطب الأسنان" data-fr="Clinique Abu Ayoub">عيادة أبو أيوب لطب الأسنان</span></p>
+    </div>
+  </footer>
+
+  <!-- زر WhatsApp العائم -->
+  <a href="#" class="whatsapp-float" id="floatingWhatsapp" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- زر العودة للأعلى -->
+  <button class="back-to-top" id="backToTop" aria-label="العودة إلى الأعلى">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- نافذة تفاصيل الخدمة -->
+  <div class="modal" id="serviceModal" hidden>
+    <div class="modal-box">
+      <button class="modal-close" id="modalClose" aria-label="إغلاق"><i class="fa-solid fa-xmark"></i></button>
+      <h3 id="modalTitle"></h3>
+      <p id="modalText"></p>
+      <a href="#booking" class="btn btn-primary" id="modalBook">
+        <span data-ar="احجز هذه الخدمة" data-fr="Réserver ce service">احجز هذه الخدمة</span>
+      </a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+                                                                </html>
